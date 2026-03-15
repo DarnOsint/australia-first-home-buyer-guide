@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free Australian First Home Buyer Calculator 2025. Check FHOG eligibility, stamp duty concessions, FHSS scheme benefits, deposit requirements, and LMI estimates for all states and territories.">
+    <meta name="keywords" content="First Home Owner Grant, FHOG, stamp duty concession, first home buyer Australia, FHSS, First Home Super Saver Scheme, Help to Buy, deposit calculator, LMI estimate, NSW, VIC, QLD, WA, SA, TAS, ACT, NT">
+    <meta name="author" content="DarnOsint">
+    <title>Australian First Home Buyer Guide 2025 | FHOG & Stamp Duty Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Australian First Home Buyer Guide 2025</h1>
+            <p class="subtitle">Free FHOG, Stamp Duty & Upfront Cost Calculator</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Calculator Section -->
+        <section class="calculator-section" id="calculator">
+            <h2>Calculate Your First Home Costs</h2>
+            <form id="calc-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="state">State / Territory</label>
+                        <select id="state" required>
+                            <option value="">Select your state</option>
+                            <option value="NSW">New South Wales (NSW)</option>
+                            <option value="VIC">Victoria (VIC)</option>
+                            <option value="QLD">Queensland (QLD)</option>
+                            <option value="WA">Western Australia (WA)</option>
+                            <option value="SA">South Australia (SA)</option>
+                            <option value="TAS">Tasmania (TAS)</option>
+                            <option value="ACT">Australian Capital Territory (ACT)</option>
+                            <option value="NT">Northern Territory (NT)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="property-value">Property Value ($)</label>
+                        <input type="number" id="property-value" min="0" step="1000" placeholder="e.g. 600000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="property-type">Property Type</label>
+                        <select id="property-type" required>
+                            <option value="new">New Home / Off-the-Plan</option>
+                            <option value="established">Established Home</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="income">Annual Income ($)</label>
+                        <input type="number" id="income" min="0" step="1000" placeholder="e.g. 90000" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-calculate">Calculate</button>
+            </form>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section" id="results" style="display:none;">
+            <h2>Your Results</h2>
+            <div class="results-grid">
+                <div class="result-card" id="fhog-card">
+                    <h3>First Home Owner Grant (FHOG)</h3>
+                    <div class="result-amount" id="fhog-amount">$0</div>
+                    <p class="result-detail" id="fhog-detail"></p>
+                </div>
+                <div class="result-card" id="stamp-card">
+                    <h3>Stamp Duty</h3>
+                    <div class="result-amount" id="stamp-amount">$0</div>
+                    <p class="result-detail" id="stamp-detail"></p>
+                </div>
+                <div class="result-card" id="fhss-card">
+                    <h3>FHSS Scheme</h3>
+                    <div class="result-amount" id="fhss-amount">Up to $50,000</div>
+                    <p class="result-detail" id="fhss-detail"></p>
+                </div>
+                <div class="result-card" id="deposit-card">
+                    <h3>Deposit Required</h3>
+                    <div class="result-amount" id="deposit-amount">$0</div>
+                    <p class="result-detail" id="deposit-detail"></p>
+                </div>
+                <div class="result-card" id="lmi-card">
+                    <h3>LMI Estimate</h3>
+                    <div class="result-amount" id="lmi-amount">$0</div>
+                    <p class="result-detail" id="lmi-detail"></p>
+                </div>
+                <div class="result-card total-card" id="total-card">
+                    <h3>Total Estimated Upfront Costs</h3>
+                    <div class="result-amount" id="total-amount">$0</div>
+                    <p class="result-detail" id="total-detail"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FHSS Info Section -->
+        <section class="info-section" id="fhss-info">
+            <h2>First Home Super Saver Scheme (FHSS)</h2>
+            <p>The FHSS scheme allows you to make <strong>voluntary contributions</strong> to your superannuation fund to save for your first home. Key details:</p>
+            <ul>
+                <li>Maximum <strong>$15,000 per financial year</strong> in voluntary contributions</li>
+                <li>Maximum <strong>$50,000 total</strong> across all years</li>
+                <li>Contributions are taxed at 15% (concessional) instead of your marginal tax rate</li>
+                <li>Withdrawals are taxed at your marginal rate minus a 30% offset</li>
+                <li>You must apply to the ATO for a determination and release of funds</li>
+                <li>You must sign a contract to purchase or build within 12 months of requesting withdrawal (extensions available)</li>
+            </ul>
+        </section>
+
+        <!-- Help to Buy Section -->
+        <section class="info-section" id="help-to-buy">
+            <h2>Help to Buy Scheme</h2>
+            <p>The federal <strong>Help to Buy</strong> shared equity scheme assists eligible first home buyers:</p>
+            <ul>
+                <li>Government contributes up to <strong>40% of a new home</strong> or <strong>30% of an existing home</strong> purchase price</li>
+                <li>Buyers need a minimum <strong>2% deposit</strong> (no LMI required)</li>
+                <li>Income cap: <strong>$90,000 for singles</strong>, <strong>$120,000 for couples</strong></li>
+                <li>Property price caps vary by state and region</li>
+                <li>10,000 places available per year</li>
+                <li>You repay the government's share when you sell, or you can buy it back over time</li>
+            </ul>
+        </section>
+
+        <!-- Comparison Table -->
+        <section class="comparison-section" id="comparison">
+            <h2>State-by-State Comparison</h2>
+            <div class="table-wrapper">
+                <table id="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>State</th>
+                            <th>FHOG Amount</th>
+                            <th>FHOG Property Cap</th>
+                            <th>FHOG Property Type</th>
+                            <th>Stamp Duty Exemption Threshold</th>
+                            <th>Stamp Duty Concession Range</th>
+                        </tr>
+                    </thead>
+                    <tbody id="comparison-body">
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Donate Section -->
+        <section class="donate-section">
+            <h2>Support This Free Tool</h2>
+            <p>This calculator is 100% free with no ads or data collection. If it helped you, please consider a donation:</p>
+            <div class="donate-addresses">
+                <div class="donate-item">
+                    <strong>Bitcoin (BTC):</strong>
+                    <code>bc1pzwa89e05x3ym25729tdduc0t77ktpe2xf24mwlw6ryamx3dz6v9q478eul</code>
+                </div>
+                <div class="donate-item">
+                    <strong>Solana (SOL):</strong>
+                    <code>DScse4Skd1JpW3sc7RrdMeJdZVkUpXw6X98B28Uv9Gmp</code>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 DarnOsint. Licensed under MIT. This tool provides estimates only and does not constitute financial advice.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
